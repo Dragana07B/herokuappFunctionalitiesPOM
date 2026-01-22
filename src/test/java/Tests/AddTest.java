@@ -25,6 +25,5 @@ public class AddTest extends BaseTest {
         } catch (Exception e) {
         }
         Assert.assertFalse(deletebuttonIsVisible);
-
     }
 }

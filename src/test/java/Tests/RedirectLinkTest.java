@@ -12,7 +12,6 @@ public class RedirectLinkTest extends BaseTest {
 
         driver.navigate().to("https://the-internet.herokuapp.com/");
     }
-
     @Test
     public void userCanRedirectToAnotherPageWithClickOnRedirectLink(){
         homePage.clickOnRedirectLinkButton();
